@@ -15,7 +15,7 @@ I build software to understand how things work underneath all the ui. Most proje
 Standard computer-based testing software often feels old and rigid to populate with complex questions. I built this two-part ecosystem to tackle both sides of the problem: running secure, responsive exams, and transforming messy examination papers into clean, machine readable data.
 
 <details>
-<summary>Technical breakdown & pipeline details</summary>
+<summary>Technical breakdown & details</summary>
        
 - **CBT Core**: Built with TypeScript and Node.js with a distinctive interface. Handles high concurrency exam delivery, stays persistence across network drops, and automated cheat detection.
 - **NTA LaTeX Extractor**: A Python and computer vision pipeline designed to take in thousands of scanned JEE, NEET, and MHT-CET exam papers. Rather than relying on naive OCR that mangles formulas and diagrams, it pairs multimodal vision models with OpenCV ink-projection strat to cleanly extract mathematical expressions into LaTeX, format tables into semantic markup, and isolate diagrams with sub-pixel Lanczos4 anti-aliased cropping.
